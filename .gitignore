@@ -1,0 +1,8 @@
+.DS_Store
+.env
+.env.*
+*.pem
+*.key
+raw/
+secrets/
+backups/
